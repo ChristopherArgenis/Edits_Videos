@@ -1,0 +1,6 @@
+work/
+*.wav
+*.mp4
+*.MOV
+node_modules/
+.hyperframes/
